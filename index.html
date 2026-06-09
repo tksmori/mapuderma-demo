@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mapuderma | Cuidado natural para piel y cabello</title>
+  <meta name="description" content="Cosmética natural elaborada con algas y plantas del litoral central de Chile. Rutinas faciales, cuidado capilar y productos naturales." />
+  <style>
+    :root{
+      --green:#315d2b;
+      --green2:#6f9958;
+      --sage:#eaf1e5;
+      --cream:#fbf8ef;
+      --dark:#162414;
+      --muted:#5e6b59;
+      --white:#ffffff;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;background:var(--cream);color:var(--dark);line-height:1.5}
+    a{text-decoration:none;color:inherit}
+    img{max-width:100%;display:block}
+    .container{width:min(1120px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:50;background:rgba(251,248,239,.88);backdrop-filter:blur(12px);border-bottom:1px solid rgba(49,93,43,.12)}
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.12em;color:var(--green)}
+    .brand-mark{width:38px;height:38px;border:2px solid var(--green);border-radius:50%;display:grid;place-items:center;font-weight:900}
+    .links{display:flex;gap:22px;font-size:14px;color:var(--muted)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border-radius:999px;font-weight:700;background:var(--green);color:white;border:1px solid var(--green);box-shadow:0 10px 20px rgba(49,93,43,.16)}
+    .btn.secondary{background:transparent;color:var(--green)}
+    .hero{min-height:78vh;display:grid;align-items:center;position:relative;overflow:hidden;background:linear-gradient(90deg,rgba(22,36,20,.86),rgba(22,36,20,.52)),url('assets/catalogo-p1.jpg') center/cover no-repeat;color:white}
+    .hero-content{max-width:760px;padding:88px 0}
+    .eyebrow{font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:#cfe1c6;font-weight:800;margin-bottom:18px}
+    h1{font-family:Georgia, 'Times New Roman', serif;font-size:clamp(48px,8vw,92px);line-height:.92;margin:0 0 24px;letter-spacing:-.04em}
+    .hero p{font-size:clamp(18px,2vw,23px);max-width:720px;color:#eef5e9;margin:0 0 32px}
+    .actions{display:flex;gap:14px;flex-wrap:wrap}
+    .section{padding:82px 0}
+    .section.alt{background:var(--sage)}
+    .section-title{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:34px}
+    h2{font-family:Georgia, 'Times New Roman', serif;font-size:clamp(34px,5vw,58px);line-height:1;margin:0;color:var(--green)}
+    .lead{color:var(--muted);font-size:18px;max-width:700px;margin:14px 0 0}
+    .features{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:34px}
+    .feature{background:white;border:1px solid rgba(49,93,43,.1);border-radius:22px;padding:24px;box-shadow:0 10px 30px rgba(22,36,20,.06)}
+    .feature b{display:block;color:var(--green);font-size:18px;margin-bottom:8px}
+    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+    .catalog-card{background:white;border-radius:26px;overflow:hidden;box-shadow:0 18px 45px rgba(22,36,20,.12);border:1px solid rgba(49,93,43,.1)}
+    .catalog-card img{width:100%;height:auto}
+    .small-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+    .product{background:white;border-radius:24px;padding:22px;border:1px solid rgba(49,93,43,.1);box-shadow:0 14px 38px rgba(22,36,20,.08)}
+    .product h3{margin:0 0 8px;color:var(--green);font-size:22px}
+    .price{font-weight:900;font-size:22px;margin:8px 0;color:var(--dark)}
+    .product ul{padding-left:18px;color:var(--muted);margin:10px 0 0}
+    .cta{background:linear-gradient(135deg,var(--green),#173819);color:white;border-radius:34px;padding:50px;display:grid;grid-template-columns:1.5fr .8fr;gap:32px;align-items:center}
+    .cta h2{color:white}
+    .cta p{color:#e8f2e3;font-size:18px}
+    footer{padding:36px 0;background:#142113;color:#dbe8d5;text-align:center}
+    .footer-links{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:12px;color:#c8d9bf}
+    @media (max-width:900px){.links{display:none}.features,.small-grid{grid-template-columns:1fr 1fr}.grid,.cta{grid-template-columns:1fr}.hero{min-height:70vh}.section{padding:60px 0}}
+    @media (max-width:560px){.features,.small-grid{grid-template-columns:1fr}.cta{padding:30px}.actions .btn{width:100%}.brand{letter-spacing:.06em}h1{font-size:46px}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <a class="brand" href="#inicio"><span class="brand-mark">M</span><span>MAPUDERMA</span></a>
+    <nav class="links">
+      <a href="#nosotros">Nosotros</a>
+      <a href="#rutinas">Rutinas</a>
+      <a href="#productos">Productos</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <a class="btn secondary" href="https://www.instagram.com/mapuderma" target="_blank">Instagram</a>
+  </div>
+</header>
+
+<main id="inicio">
+  <section class="hero">
+    <div class="container hero-content">
+      <div class="eyebrow">Algas y plantas del litoral central</div>
+      <h1>Cuidado natural para piel y cabello</h1>
+      <p>Cosmética natural inspirada en ingredientes botánicos, algas y extractos seleccionados para acompañar rutinas faciales, capilares y corporales.</p>
+      <div class="actions">
+        <a class="btn" href="#rutinas">Ver rutinas</a>
+        <a class="btn secondary" href="https://wa.me/56949574216" target="_blank">Contactar por WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="nosotros" class="section">
+    <div class="container">
+      <div class="section-title">
+        <div>
+          <h2>Mapuderma</h2>
+          <p class="lead">Productos de cuidado personal elaborados con enfoque natural, usando algas, plantas y extractos botánicos del litoral central de Chile.</p>
+        </div>
+      </div>
+      <div class="features">
+        <div class="feature"><b>Ingredientes naturales</b><span>Formulaciones con plantas, algas y extractos seleccionados.</span></div>
+        <div class="feature"><b>Cuidado facial</b><span>Rutinas para piel sensible, manchas, piel grasa y signos de edad.</span></div>
+        <div class="feature"><b>Cuidado capilar</b><span>Productos orientados al fortalecimiento y reparación del cabello.</span></div>
+        <div class="feature"><b>Compra asistida</b><span>Asesoría y contacto directo por WhatsApp e Instagram.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="rutinas" class="section alt">
+    <div class="container">
+      <h2>Rutinas destacadas</h2>
+      <p class="lead">Rutinas organizadas según distintas necesidades de la piel.</p>
+      <div class="grid" style="margin-top:34px">
+        <div class="catalog-card"><img src="assets/catalogo-p2.jpg" alt="Rutina Anti Edad y Rutina Piel Sensible"></div>
+        <div class="catalog-card"><img src="assets/catalogo-p3.jpg" alt="Rutina Despigmentante y Rutina Piel Seborreica"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="productos" class="section">
+    <div class="container">
+      <h2>Productos principales</h2>
+      <p class="lead">Selección de productos faciales, capilares y complementarios presentes en el catálogo Mapuderma.</p>
+      <div class="small-grid" style="margin-top:34px">
+        <div class="product"><h3>Crema Humectante</h3><div class="price">$12.900</div><ul><li>Hidratación profunda</li><li>Piel sensible</li><li>Uso diario</li></ul></div>
+        <div class="product"><h3>Sérum Contorno de Ojos</h3><div class="price">$16.900</div><ul><li>Ayuda a suavizar líneas de expresión</li><li>Efecto revitalizante</li><li>Rápida absorción</li></ul></div>
+        <div class="product"><h3>Protector Solar</h3><div class="price">$17.900</div><ul><li>Protección diaria</li><li>Fácil absorción</li><li>No deja sensación grasosa</li></ul></div>
+      </div>
+      <div class="grid" style="margin-top:28px">
+        <div class="catalog-card"><img src="assets/catalogo-p4.jpg" alt="Productos faciales más vendidos"></div>
+        <div class="catalog-card"><img src="assets/catalogo-p5.jpg" alt="Cuidado capilar"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="container">
+      <h2>Complementarios</h2>
+      <p class="lead">Desodorante orgánico, bálsamo labial, crema de manos y cuerpo, y post solar refrescante.</p>
+      <div class="catalog-card" style="margin-top:34px;max-width:620px"><img src="assets/catalogo-p6.jpg" alt="Productos complementarios"></div>
+    </div>
+  </section>
+
+  <section id="contacto" class="section">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2>¿Quieres conocer qué producto se adapta mejor a tu piel?</h2>
+          <p>Escríbenos para recibir orientación, revisar disponibilidad y coordinar tu pedido.</p>
+        </div>
+        <div class="actions">
+          <a class="btn" style="background:white;color:var(--green)" href="https://wa.me/56949574216" target="_blank">WhatsApp</a>
+          <a class="btn secondary" style="color:white;border-color:rgba(255,255,255,.55)" href="https://www.instagram.com/mapuderma" target="_blank">Instagram</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <strong>MAPUDERMA</strong>
+    <div class="footer-links">
+      <span>@mapuderma</span>
+      <span>+56 9 4957 4216</span>
+      <span>Cuidado natural para piel y cabello</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
